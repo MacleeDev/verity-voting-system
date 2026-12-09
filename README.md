@@ -13,6 +13,7 @@ recorded on the blockchain.
 ![Express](https://img.shields.io/badge/Express-4-000000?logo=express)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose%208-47A248?logo=mongodb&logoColor=white)
 ![ethers.js](https://img.shields.io/badge/ethers.js-6-2535A0)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 <img src="docs/screenshots/home.png" alt="Verity home page showing a live election, countdown and turnout" width="820" />
 
@@ -34,6 +35,7 @@ recorded on the blockchain.
 - [Project structure](#project-structure)
 - [Configuration](#configuration)
 - [Troubleshooting](#troubleshooting)
+- [License](#license)
 
 ## Features
 
@@ -335,3 +337,7 @@ Set `SEPOLIA_RPC_URL`, `DEPLOYER_PRIVATE_KEY` and `ETHERSCAN_API_KEY` first.
 On a public network, also:
 - update the network settings in [`frontend/src/utils/localNode.js`](frontend/src/utils/localNode.js);
 - serve the backend over HTTPS.
+
+## License
+
+Released under the [MIT License](LICENSE).

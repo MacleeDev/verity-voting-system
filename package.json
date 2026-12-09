@@ -22,5 +22,6 @@
   },
   "devDependencies": {
     "solc": "^0.8.24"
-  }
+  },
+  "license": "MIT"
 }
