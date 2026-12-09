@@ -1,0 +1,26 @@
+{
+  "name": "blockchain-voting-system",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "chain": "anvil --state anvil-state.json --state-interval 5",
+    "chain:reset": "node -e \"require('fs').rmSync('anvil-state.json',{force:true})\" && npm run chain",
+    "build:contracts": "cd contracts && forge build",
+    "test:contracts": "cd contracts && forge test -vvv",
+    "deploy:local": "cd contracts && forge script script/Deploy.s.sol:DeployElection --rpc-url localhost --broadcast",
+    "deploy:local:fallback": "node scripts/deploy-local.js",
+    "export:contract-data": "cd contracts && ./script/export-contract-data.sh",
+    "backend": "npm run dev --workspace=backend",
+    "frontend": "npm start --workspace=frontend",
+    "test:backend": "npm test --workspace=backend",
+    "test:frontend": "npm test --workspace=frontend -- --watchAll=false",
+    "test": "npm run test:contracts && npm run test:backend && npm run test:frontend"
+  },
+  "devDependencies": {
+    "solc": "^0.8.24"
+  }
+}

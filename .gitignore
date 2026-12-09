@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+contracts/out/
+contracts/cache/
+contracts/broadcast/*/31337/
+contracts/lib/
+shared-contract-data/
+frontend/build/
+frontend/src/contractData.json
+*.log
+anvil-state.json
+.vscode/
